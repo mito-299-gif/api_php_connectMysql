@@ -1,0 +1,13 @@
+start
+
+php -S localhost:90 
+
+api
+
+http://localhost:90/login
+http://localhost:90/register
+
+
+api show setecl tata table
+
+http://localhost:90/show
